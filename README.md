@@ -1,7 +1,11 @@
-learnNPractice
-=====
+# learnNPractice
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://github.com/pre-commit/pre-commit)
+[![Focus: Self-Learning](https://img.shields.io/badge/focus-Self%20Learning%20%26%20Practice-7057ff.svg)](#)
+[![Topics: DSA & Challenges](https://img.shields.io/badge/topics-DSA%20%26%20Challenges-0075ca.svg)](#)
+[![Platforms: 35+ Sources](https://img.shields.io/badge/platforms-35%2B%20Learning%20Sources-orange.svg)](#)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/sagarnikam123/learnNPractice/pulls)
 
 > learn by coding
 
