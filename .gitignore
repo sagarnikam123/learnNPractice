@@ -21,3 +21,10 @@ target
 *.tfstate.*
 .terraformrc
 terraform.rc
+
+# java
+*.class
+
+# python
+*.pyc
+
