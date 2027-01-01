@@ -21,6 +21,7 @@ target
 *.tfstate.*
 .terraformrc
 terraform.rc
+.terraform.lock.hcl
 
 # java
 *.class
